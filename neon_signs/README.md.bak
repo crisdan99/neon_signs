@@ -1,0 +1,46 @@
+# Neon Signs - Neon Signs for Luanti
+
+## Description
+
+Customizable neon sign mod for Luanti (Minetest). Create bright signs with editable text in 13 vibrant colors that light up the darkness.
+
+## Features
+
+✨ **13 Colors Available:**
+- Blue
+- Yellow
+- Red
+- Orange
+- Brown
+- Pink
+- Fuchsia
+- Violet
+- Green
+- Gray
+- White
+- Black
+- Light Blue
+
+🔆 **Glow in the Dark:** All signs emit light (level 12)
+
+📝 **Customizable Text:** Right-click on any sign to edit the text
+
+🖼️ **Empty Frames:** You can also use the signs as decorative frames without text
+
+## Installation
+
+1. Download or clone this repository
+2. Copy the `luanti_neon_signs` folder to your Luanti mods folder:
+
+- **Linux:** `~/.minetest/mods/`
+
+- **Windows:** `C:\Users\YourUsername\AppData\Local\Minetest\mods\`
+
+- **macOS:** `~/Library/Application Support/minetest/mods/`
+3. Enable the mod in your world or server
+
+## Usage
+
+### Creating Signs
+
+Each color has its own crafting recipe: 
